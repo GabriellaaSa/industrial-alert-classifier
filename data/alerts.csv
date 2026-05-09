@@ -1,0 +1,801 @@
+texto,categoria,severidade
+Turbidez elevada detectada no sistema de drenagem — verificar imediatamente.,ambiental,alto
+Efluente fora dos parâmetros de pH no tanque de descarte,ambiental,alto
+Desgaste acelerado na correia transportadora 03 — verificar imediatamente.,mecanico,alto
+Registro de quase acidente na operação de içamento Acionado em inspeção de rotina.,seguranca,medio
+desgaste acelerado na correia transportadora 03,mecanico,alto
+Emissão de poeira acima do limite legal na área urbana Acionado em inspeção de rotina.,ambiental,critico
+aquecimento moderado no cabo de alimentação,eletrico,medio
+Operador sem habilitação em equipamento pesado Acionado em inspeção de rotina.,seguranca,alto
+ALERTA: Pequena variação no pH do sistema de tratamento,ambiental,baixo
+EPI inadequado detectado em operador de empilhadeira Acionado em inspeção de rotina.,seguranca,alto
+Desgaste acelerado na correia transportadora 03 — verificar imediatamente.,mecanico,alto
+tensão instável detectada no barramento principal,eletrico,alto
+Contaminação do lençol freático confirmada no setor sul Acionado em inspeção de rotina.,ambiental,critico
+Desgaste acelerado na correia transportadora 03 — verificar imediatamente.,mecanico,alto
+falha intermitente no relé de proteção r-14,eletrico,medio
+Variação mínima de frequência detectada,eletrico,baixo
+falha no sistema de aterramento da área de britagem,eletrico,critico
+Pequena oscilação de corrente no motor secundário,eletrico,baixo
+vazamento crítico de efluente no córrego adjacente,ambiental,critico
+procedimento de segurança não seguido no turno noturno,seguranca,medio
+Nível de poeira acima do permitido na área de britagem Acionado em inspeção de rotina.,ambiental,alto
+Procedimento de segurança não seguido no turno noturno Acionado em inspeção de rotina.,seguranca,medio
+emissão de poeira acima do limite legal na área urbana,ambiental,critico
+Emissão de ruído moderada registrada no turno noturno,ambiental,medio
+Temperatura dentro do limite no quadro elétrico Acionado em inspeção de rotina.,eletrico,baixo
+Temperatura crítica no redutor da escavadeira — verificar imediatamente.,mecanico,critico
+Temperatura elevada no transformador TR-02,eletrico,alto
+Contaminação do lençol freático confirmada no setor sul,ambiental,critico
+Pequeno acúmulo de resíduos sólidos em área inadequada,ambiental,medio
+sinalização temporária mal posicionada na área c,seguranca,baixo
+ALERTA: Falha total no sistema de proteção do transformador,eletrico,critico
+Temperatura elevada no mancal da bomba hidráulica Acionado em inspeção de rotina.,mecanico,alto
+Sinalização temporária mal posicionada na área C Acionado em inspeção de rotina.,seguranca,baixo
+ALERTA: Ruído elétrico identificado no circuito de controle,eletrico,baixo
+Temperatura crítica no redutor da escavadeira — verificar imediatamente.,mecanico,critico
+vibração extrema detectada na bomba de polpa,mecanico,critico
+Turbidez elevada detectada no sistema de drenagem Acionado em inspeção de rotina.,ambiental,alto
+Variação mínima de frequência detectada Acionado em inspeção de rotina.,eletrico,baixo
+Variação mínima na turbidez da água de processo — verificar imediatamente.,ambiental,baixo
+ALERTA: Pequeno acúmulo de resíduos sólidos em área inadequada,ambiental,medio
+Temperatura moderadamente elevada no compressor — verificar imediatamente.,mecanico,medio
+ALERTA: Sobrecarga no inversor de frequência do motor 04,eletrico,alto
+temperatura ligeiramente acima do normal no painel,mecanico,baixo
+ALERTA: Falha intermitente no relé de proteção R-14,eletrico,medio
+Pequena irregularidade em checklist de segurança Acionado em inspeção de rotina.,seguranca,baixo
+procedimento de segurança não seguido no turno noturno,seguranca,medio
+Risco de desabamento identificado na cava norte,seguranca,critico
+Pequena irregularidade em checklist de segurança Acionado em inspeção de rotina.,seguranca,baixo
+Rompimento de dique de rejeitos detectado na barragem Acionado em inspeção de rotina.,ambiental,critico
+Registro de quase acidente na operação de içamento,seguranca,medio
+Temperatura elevada no transformador TR-02 — verificar imediatamente.,eletrico,alto
+ruído anormal identificado no redutor secundário,mecanico,medio
+Efluente fora dos parâmetros de pH no tanque de descarte — verificar imediatamente.,ambiental,alto
+corrente assimétrica nas fases do motor da bomba,eletrico,alto
+corrente levemente desbalanceada no motor m-08,eletrico,medio
+Temperatura dentro do limite no quadro elétrico — verificar imediatamente.,eletrico,baixo
+Trabalhador em área de risco sem equipamento de proteção — verificar imediatamente.,seguranca,critico
+corrente levemente desbalanceada no motor m-08,eletrico,medio
+vibração dentro do limite mas com tendência crescente,mecanico,baixo
+Pequeno ruído identificado na correia B12,mecanico,baixo
+ALERTA: Falha no sistema de bloqueio e etiquetagem LOTO,seguranca,alto
+Emissão de ruído moderada registrada no turno noturno — verificar imediatamente.,ambiental,medio
+Nível de poeira acima do permitido na área de britagem,ambiental,alto
+ALERTA: Variação de tensão acima do permitido no setor C,eletrico,medio
+Arco elétrico detectado no quadro de distribuição Acionado em inspeção de rotina.,eletrico,critico
+risco de desabamento identificado na cava norte,seguranca,critico
+ALERTA: Colapso estrutural detectado na grelha do britador,mecanico,critico
+resíduo sólido em quantidade mínima fora do local correto,ambiental,baixo
+leve variação de tensão no circuito auxiliar,eletrico,baixo
+Folga detectada no acoplamento do motor elétrico — verificar imediatamente.,mecanico,alto
+Equipamento de combate a incêndio vencido no setor B Acionado em inspeção de rotina.,seguranca,medio
+Vibração dentro do limite mas com tendência crescente — verificar imediatamente.,mecanico,baixo
+ALERTA: Variação mínima na turbidez da água de processo,ambiental,baixo
+temperatura crítica no redutor da escavadeira,mecanico,critico
+Temperatura crítica no redutor da escavadeira — verificar imediatamente.,mecanico,critico
+Vibração dentro do limite mas com tendência crescente,mecanico,baixo
+Temperatura dentro do limite no quadro elétrico — verificar imediatamente.,eletrico,baixo
+Falha no sistema de bloqueio e etiquetagem LOTO,seguranca,alto
+Pequena irregularidade em checklist de segurança — verificar imediatamente.,seguranca,baixo
+ALERTA: EPI com pequeno dano identificado em inspeção,seguranca,baixo
+Risco de desabamento identificado na cava norte,seguranca,critico
+Temperatura moderadamente elevada no compressor Acionado em inspeção de rotina.,mecanico,medio
+ALERTA: Temperatura elevada no mancal da bomba hidráulica,mecanico,alto
+Temperatura elevada no mancal da bomba hidráulica Acionado em inspeção de rotina.,mecanico,alto
+Sinalização temporária ausente em área de manutenção,seguranca,medio
+resíduo sólido em quantidade mínima fora do local correto,ambiental,baixo
+Resíduo sólido em quantidade mínima fora do local correto — verificar imediatamente.,ambiental,baixo
+Falha na proteção de sobrecorrente do painel P07,eletrico,alto
+Temperatura dentro do limite no quadro elétrico — verificar imediatamente.,eletrico,baixo
+Pressão acima do limite na linha de ar comprimido Acionado em inspeção de rotina.,mecanico,alto
+Derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+ph do efluente ligeiramente fora do padrão permitido,ambiental,medio
+Tensão instável detectada no barramento principal,eletrico,alto
+variação mínima de frequência detectada,eletrico,baixo
+Emissão de poeira acima do limite legal na área urbana — verificar imediatamente.,ambiental,critico
+Rompimento de dique de rejeitos detectado na barragem — verificar imediatamente.,ambiental,critico
+Poeira moderadamente elevada detectada no setor leste Acionado em inspeção de rotina.,ambiental,medio
+Leve aumento no nível de poeira no pátio de estocagem — verificar imediatamente.,ambiental,baixo
+vibração excessiva no rolamento do ventilador,mecanico,alto
+Leve aumento no nível de poeira no pátio de estocagem Acionado em inspeção de rotina.,ambiental,baixo
+Leve variação de vibração no motor auxiliar — verificar imediatamente.,mecanico,baixo
+Vazamento de produto químico corrosivo no setor 4 Acionado em inspeção de rotina.,seguranca,critico
+pressão acima do limite na linha de ar comprimido,mecanico,alto
+Vibração fora do padrão no ventilador de exaustão,mecanico,medio
+temperatura elevada no mancal da bomba hidráulica,mecanico,alto
+Curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+Leve variação de tensão no circuito auxiliar — verificar imediatamente.,eletrico,baixo
+Pequena variação no pH do sistema de tratamento — verificar imediatamente.,ambiental,baixo
+curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+Temperatura dentro do limite no quadro elétrico,eletrico,baixo
+Risco de desabamento identificado na cava norte Acionado em inspeção de rotina.,seguranca,critico
+Sinalização temporária ausente em área de manutenção Acionado em inspeção de rotina.,seguranca,medio
+folga detectada no acoplamento do motor elétrico,mecanico,alto
+Quebra iminente do eixo da correia transportadora Acionado em inspeção de rotina.,mecanico,critico
+Emissão de ruído moderada registrada no turno noturno — verificar imediatamente.,ambiental,medio
+desgaste moderado nas sapatas do freio,mecanico,medio
+procedimento de segurança não seguido no turno noturno,seguranca,medio
+Ruído levemente acima do padrão interno registrado — verificar imediatamente.,ambiental,baixo
+Curto-circuito detectado no painel elétrico da subestação — verificar imediatamente.,eletrico,critico
+arco elétrico detectado no quadro de distribuição,eletrico,critico
+Temperatura moderada no quadro de comandos elétricos — verificar imediatamente.,eletrico,medio
+Ruído elétrico identificado no circuito de controle,eletrico,baixo
+Desgaste moderado nas sapatas do freio Acionado em inspeção de rotina.,mecanico,medio
+pH do efluente ligeiramente fora do padrão permitido Acionado em inspeção de rotina.,ambiental,medio
+Falha total no sistema de proteção do transformador Acionado em inspeção de rotina.,eletrico,critico
+sobrecarga no inversor de frequência do motor 04,eletrico,alto
+Pequena irregularidade em checklist de segurança Acionado em inspeção de rotina.,seguranca,baixo
+Vibração extrema detectada na bomba de polpa Acionado em inspeção de rotina.,mecanico,critico
+Temperatura elevada no transformador TR-02 Acionado em inspeção de rotina.,eletrico,alto
+ALERTA: Nível de poeira acima do permitido na área de britagem,ambiental,alto
+ALERTA: Efluente fora dos parâmetros de pH no tanque de descarte,ambiental,alto
+Corrente assimétrica nas fases do motor da bomba,eletrico,alto
+folga detectada no acoplamento do motor elétrico,mecanico,alto
+Ruído acima do permitido pela legislação na área externa,ambiental,alto
+ALERTA: Variação de tensão acima do permitido no setor C,eletrico,medio
+EPI com prazo de validade vencido identificado,seguranca,medio
+Leve aumento no nível de poeira no pátio de estocagem — verificar imediatamente.,ambiental,baixo
+Temperatura moderada no quadro de comandos elétricos Acionado em inspeção de rotina.,eletrico,medio
+Derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+falha total no sistema de proteção do transformador,eletrico,critico
+ALERTA: Registro de quase acidente na operação de içamento,seguranca,medio
+Falha no sistema de bloqueio e etiquetagem LOTO — verificar imediatamente.,seguranca,alto
+Falha total no sistema de proteção do transformador Acionado em inspeção de rotina.,eletrico,critico
+ALERTA: Falha crítica no rolamento do motor principal da britagem,mecanico,critico
+Sinalização de área de risco danificada na mina — verificar imediatamente.,seguranca,alto
+ALERTA: Ruído anormal identificado no redutor secundário,mecanico,medio
+ALERTA: Falha intermitente no relé de proteção R-14,eletrico,medio
+nível de poeira acima do permitido na área de britagem,ambiental,alto
+Registro de quase acidente na operação de içamento,seguranca,medio
+ALERTA: Derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+Falha crítica no rolamento do motor principal da britagem — verificar imediatamente.,mecanico,critico
+nível de material particulado acima da média no pátio,ambiental,medio
+Ruído levemente acima do padrão interno registrado Acionado em inspeção de rotina.,ambiental,baixo
+Sinalização temporária ausente em área de manutenção Acionado em inspeção de rotina.,seguranca,medio
+ALERTA: Registro de comportamento inseguro em observação de campo,seguranca,baixo
+Variação mínima na turbidez da água de processo Acionado em inspeção de rotina.,ambiental,baixo
+Pequeno acúmulo de resíduos sólidos em área inadequada Acionado em inspeção de rotina.,ambiental,medio
+Sinalização temporária ausente em área de manutenção,seguranca,medio
+Emissão de gases acima do limite no forno de pelotização — verificar imediatamente.,ambiental,alto
+Temperatura elevada no transformador TR-02 Acionado em inspeção de rotina.,eletrico,alto
+Vazamento crítico de efluente no córrego adjacente,ambiental,critico
+Falha intermitente no relé de proteção R-14 — verificar imediatamente.,eletrico,medio
+Aquecimento moderado no cabo de alimentação,eletrico,medio
+variação mínima de frequência detectada,eletrico,baixo
+Temperatura elevada no mancal da bomba hidráulica — verificar imediatamente.,mecanico,alto
+folga leve detectada no conjunto de rolamentos,mecanico,medio
+ALERTA: Leve variação de tensão no circuito auxiliar,eletrico,baixo
+Ruído elétrico identificado no circuito de controle — verificar imediatamente.,eletrico,baixo
+Trabalhador em área de risco sem equipamento de proteção — verificar imediatamente.,seguranca,critico
+Variação de tensão acima do permitido no setor C — verificar imediatamente.,eletrico,medio
+Poeira moderadamente elevada detectada no setor leste Acionado em inspeção de rotina.,ambiental,medio
+Temperatura moderadamente elevada no compressor,mecanico,medio
+Ruído elétrico identificado no circuito de controle,eletrico,baixo
+falha total no sistema de proteção do transformador,eletrico,critico
+Nível de poeira acima do permitido na área de britagem — verificar imediatamente.,ambiental,alto
+Vibração excessiva no rolamento do ventilador,mecanico,alto
+nível de material particulado acima da média no pátio,ambiental,medio
+Emissão de poeira acima do limite legal na área urbana,ambiental,critico
+Registro de comportamento inseguro em observação de campo Acionado em inspeção de rotina.,seguranca,baixo
+Emissão de gases acima do limite no forno de pelotização Acionado em inspeção de rotina.,ambiental,alto
+Procedimento de segurança não seguido no turno noturno,seguranca,medio
+vibração dentro do limite mas com tendência crescente,mecanico,baixo
+pH do efluente ligeiramente fora do padrão permitido — verificar imediatamente.,ambiental,medio
+ALERTA: Ruído acima do permitido pela legislação na área externa,ambiental,alto
+desgaste acelerado na correia transportadora 03,mecanico,alto
+Sinalização temporária mal posicionada na área C,seguranca,baixo
+Contaminação do lençol freático confirmada no setor sul — verificar imediatamente.,ambiental,critico
+ALERTA: Vazamento de produto químico corrosivo no setor 4,seguranca,critico
+Rompimento de dique de rejeitos detectado na barragem — verificar imediatamente.,ambiental,critico
+Trabalhador em área de risco sem equipamento de proteção,seguranca,critico
+Vazamento de produto químico corrosivo no setor 4,seguranca,critico
+ALERTA: Falha no sistema de aterramento da área de britagem,eletrico,critico
+Registro de comportamento inseguro em observação de campo Acionado em inspeção de rotina.,seguranca,baixo
+EPI com pequeno dano identificado em inspeção,seguranca,baixo
+pressão acima do limite na linha de ar comprimido,mecanico,alto
+ALERTA: Nível de poeira acima do permitido na área de britagem,ambiental,alto
+desgaste mínimo detectado nos dentes da engrenagem,mecanico,baixo
+ALERTA: Variação mínima na turbidez da água de processo,ambiental,baixo
+Leve desvio no procedimento de segurança documentado — verificar imediatamente.,seguranca,baixo
+corrente assimétrica nas fases do motor da bomba,eletrico,alto
+Leve variação de vibração no motor auxiliar,mecanico,baixo
+desgaste acelerado na correia transportadora 03,mecanico,alto
+Sinalização temporária ausente em área de manutenção,seguranca,medio
+Temperatura moderadamente elevada no compressor — verificar imediatamente.,mecanico,medio
+Colapso estrutural detectado na grelha do britador Acionado em inspeção de rotina.,mecanico,critico
+Temperatura elevada no mancal da bomba hidráulica — verificar imediatamente.,mecanico,alto
+Turbidez elevada detectada no sistema de drenagem,ambiental,alto
+leve variação de tensão no circuito auxiliar,eletrico,baixo
+Trabalhador em área de risco sem equipamento de proteção Acionado em inspeção de rotina.,seguranca,critico
+Pequena variação no pH do sistema de tratamento — verificar imediatamente.,ambiental,baixo
+Temperatura moderadamente elevada no compressor Acionado em inspeção de rotina.,mecanico,medio
+Folga detectada no acoplamento do motor elétrico — verificar imediatamente.,mecanico,alto
+Pequeno ruído identificado na correia B12,mecanico,baixo
+ALERTA: Pequeno ruído identificado na correia B12,mecanico,baixo
+vibração extrema detectada na bomba de polpa,mecanico,critico
+ALERTA: Trabalhador em área de risco sem equipamento de proteção,seguranca,critico
+Vibração dentro do limite mas com tendência crescente,mecanico,baixo
+arco elétrico detectado no quadro de distribuição,eletrico,critico
+emissão de ruído moderada registrada no turno noturno,ambiental,medio
+Nível de material particulado acima da média no pátio — verificar imediatamente.,ambiental,medio
+temperatura moderadamente elevada no compressor,mecanico,medio
+Efluente fora dos parâmetros de pH no tanque de descarte,ambiental,alto
+Temperatura moderada no quadro de comandos elétricos — verificar imediatamente.,eletrico,medio
+ALERTA: Folga leve detectada no conjunto de rolamentos,mecanico,medio
+Acesso não autorizado à área restrita de explosivos Acionado em inspeção de rotina.,seguranca,alto
+Falha crítica no rolamento do motor principal da britagem,mecanico,critico
+Emissão de ruído moderada registrada no turno noturno — verificar imediatamente.,ambiental,medio
+Leve aumento no nível de poeira no pátio de estocagem Acionado em inspeção de rotina.,ambiental,baixo
+temperatura elevada no mancal da bomba hidráulica,mecanico,alto
+leve desvio no procedimento de segurança documentado,seguranca,baixo
+ALERTA: Corrente assimétrica nas fases do motor da bomba,eletrico,alto
+ALERTA: Folga leve detectada no conjunto de rolamentos,mecanico,medio
+ALERTA: Corrente assimétrica nas fases do motor da bomba,eletrico,alto
+arco elétrico detectado no quadro de distribuição,eletrico,critico
+sobrecarga crítica no motor de 2000kw da planta,eletrico,critico
+EPI inadequado detectado em operador de empilhadeira,seguranca,alto
+ALERTA: Ruído elétrico identificado no circuito de controle,eletrico,baixo
+Temperatura moderadamente elevada no compressor — verificar imediatamente.,mecanico,medio
+ALERTA: Pequena oscilação de corrente no motor secundário,eletrico,baixo
+Detector de gás tóxico ativado na área de beneficiamento Acionado em inspeção de rotina.,seguranca,critico
+Procedimento de segurança não seguido no turno noturno Acionado em inspeção de rotina.,seguranca,medio
+pequeno acúmulo de resíduos sólidos em área inadequada,ambiental,medio
+Risco de desabamento identificado na cava norte — verificar imediatamente.,seguranca,critico
+ALERTA: Colapso estrutural detectado na grelha do britador,mecanico,critico
+Operador sem habilitação em equipamento pesado Acionado em inspeção de rotina.,seguranca,alto
+Ruído anormal identificado no redutor secundário — verificar imediatamente.,mecanico,medio
+Aquecimento moderado no cabo de alimentação — verificar imediatamente.,eletrico,medio
+Vibração excessiva no rolamento do ventilador,mecanico,alto
+Sobrecarga no inversor de frequência do motor 04 Acionado em inspeção de rotina.,eletrico,alto
+Acesso não autorizado à área restrita de explosivos Acionado em inspeção de rotina.,seguranca,alto
+Emissão de poeira acima do limite legal na área urbana,ambiental,critico
+Sobrecarga crítica no motor de 2000kW da planta Acionado em inspeção de rotina.,eletrico,critico
+ALERTA: Falha total no sistema de proteção do transformador,eletrico,critico
+Pequena irregularidade em checklist de segurança — verificar imediatamente.,seguranca,baixo
+Corrente levemente desbalanceada no motor M-08,eletrico,medio
+Vibração extrema detectada na bomba de polpa Acionado em inspeção de rotina.,mecanico,critico
+ALERTA: Resíduo sólido em quantidade mínima fora do local correto,ambiental,baixo
+leve variação de tensão no circuito auxiliar,eletrico,baixo
+Leve variação de tensão no circuito auxiliar — verificar imediatamente.,eletrico,baixo
+ALERTA: Vibração excessiva no rolamento do ventilador,mecanico,alto
+Corrente levemente desbalanceada no motor M-08 — verificar imediatamente.,eletrico,medio
+ALERTA: Nível de material particulado acima da média no pátio,ambiental,medio
+emissão de poeira acima do limite legal na área urbana,ambiental,critico
+EPI com prazo de validade vencido identificado,seguranca,medio
+Corrente levemente desbalanceada no motor M-08 — verificar imediatamente.,eletrico,medio
+ALERTA: Tensão instável detectada no barramento principal,eletrico,alto
+Quebra iminente do eixo da correia transportadora,mecanico,critico
+registro de comportamento inseguro em observação de campo,seguranca,baixo
+Pequeno acúmulo de resíduos sólidos em área inadequada — verificar imediatamente.,ambiental,medio
+Folga detectada no acoplamento do motor elétrico,mecanico,alto
+Desgaste acelerado na correia transportadora 03,mecanico,alto
+Sinalização de área de risco danificada na mina Acionado em inspeção de rotina.,seguranca,alto
+Corrente assimétrica nas fases do motor da bomba,eletrico,alto
+Trabalhador em área de risco sem equipamento de proteção Acionado em inspeção de rotina.,seguranca,critico
+Desgaste mínimo detectado nos dentes da engrenagem — verificar imediatamente.,mecanico,baixo
+ALERTA: Equipamento de combate a incêndio vencido no setor B,seguranca,medio
+epi com prazo de validade vencido identificado,seguranca,medio
+Sobrecarga crítica no motor de 2000kW da planta Acionado em inspeção de rotina.,eletrico,critico
+risco de desabamento identificado na cava norte,seguranca,critico
+Sinalização de área de risco danificada na mina,seguranca,alto
+Temperatura moderada no quadro de comandos elétricos,eletrico,medio
+ALERTA: Falha intermitente no relé de proteção R-14,eletrico,medio
+ALERTA: Trabalhador em área de risco sem equipamento de proteção,seguranca,critico
+Operador sem habilitação em equipamento pesado — verificar imediatamente.,seguranca,alto
+ALERTA: Temperatura ligeiramente acima do normal no painel,mecanico,baixo
+ALERTA: Emissão de gases acima do limite no forno de pelotização,ambiental,alto
+Temperatura dentro do limite no quadro elétrico,eletrico,baixo
+pequeno ruído identificado na correia b12,mecanico,baixo
+Falha no sistema de aterramento da área de britagem,eletrico,critico
+Sinalização temporária ausente em área de manutenção Acionado em inspeção de rotina.,seguranca,medio
+pH do efluente ligeiramente fora do padrão permitido — verificar imediatamente.,ambiental,medio
+ALERTA: Temperatura elevada no mancal da bomba hidráulica,mecanico,alto
+derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+Detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+ALERTA: Ruído anormal identificado no redutor secundário,mecanico,medio
+Desgaste moderado nas sapatas do freio,mecanico,medio
+ALERTA: Variação de tensão acima do permitido no setor C,eletrico,medio
+Pressão acima do limite na linha de ar comprimido — verificar imediatamente.,mecanico,alto
+acidente com vítima na operação de carregamento,seguranca,critico
+Folga detectada no acoplamento do motor elétrico,mecanico,alto
+Procedimento de segurança não seguido no turno noturno,seguranca,medio
+Nível de material particulado acima da média no pátio,ambiental,medio
+Pequeno acúmulo de resíduos sólidos em área inadequada Acionado em inspeção de rotina.,ambiental,medio
+sinalização temporária mal posicionada na área c,seguranca,baixo
+operador sem habilitação em equipamento pesado,seguranca,alto
+Operador sem habilitação em equipamento pesado Acionado em inspeção de rotina.,seguranca,alto
+Quebra iminente do eixo da correia transportadora,mecanico,critico
+ALERTA: Vazamento de produto químico corrosivo no setor 4,seguranca,critico
+Colapso estrutural detectado na grelha do britador,mecanico,critico
+Colapso estrutural detectado na grelha do britador — verificar imediatamente.,mecanico,critico
+Pequeno ruído identificado na correia B12 Acionado em inspeção de rotina.,mecanico,baixo
+ALERTA: Poeira moderadamente elevada detectada no setor leste,ambiental,medio
+ALERTA: Vazamento crítico de efluente no córrego adjacente,ambiental,critico
+Acidente com vítima na operação de carregamento,seguranca,critico
+Temperatura ligeiramente acima do normal no painel Acionado em inspeção de rotina.,mecanico,baixo
+registro de quase acidente na operação de içamento,seguranca,medio
+registro de quase acidente na operação de içamento,seguranca,medio
+ALERTA: Temperatura ligeiramente acima do normal no painel,mecanico,baixo
+efluente fora dos parâmetros de ph no tanque de descarte,ambiental,alto
+Pequena variação no pH do sistema de tratamento — verificar imediatamente.,ambiental,baixo
+Sobrecarga no inversor de frequência do motor 04 Acionado em inspeção de rotina.,eletrico,alto
+Pequena variação no pH do sistema de tratamento — verificar imediatamente.,ambiental,baixo
+ALERTA: Equipamento de combate a incêndio vencido no setor B,seguranca,medio
+quebra iminente do eixo da correia transportadora,mecanico,critico
+falha crítica no rolamento do motor principal da britagem,mecanico,critico
+Corrente levemente desbalanceada no motor M-08 — verificar imediatamente.,eletrico,medio
+Sobrecarga no inversor de frequência do motor 04 Acionado em inspeção de rotina.,eletrico,alto
+ALERTA: Registro de comportamento inseguro em observação de campo,seguranca,baixo
+Trabalhador em área de risco sem equipamento de proteção — verificar imediatamente.,seguranca,critico
+ALERTA: Corrente levemente desbalanceada no motor M-08,eletrico,medio
+Acesso não autorizado à área restrita de explosivos Acionado em inspeção de rotina.,seguranca,alto
+acidente com vítima na operação de carregamento,seguranca,critico
+Contaminação do lençol freático confirmada no setor sul Acionado em inspeção de rotina.,ambiental,critico
+pH do efluente ligeiramente fora do padrão permitido Acionado em inspeção de rotina.,ambiental,medio
+Falha intermitente no relé de proteção R-14,eletrico,medio
+EPI inadequado detectado em operador de empilhadeira,seguranca,alto
+ALERTA: Falha crítica no rolamento do motor principal da britagem,mecanico,critico
+Falha no sistema de aterramento da área de britagem,eletrico,critico
+Vibração extrema detectada na bomba de polpa Acionado em inspeção de rotina.,mecanico,critico
+Sobrecarga crítica no motor de 2000kW da planta,eletrico,critico
+ALERTA: Equipamento de combate a incêndio vencido no setor B,seguranca,medio
+Turbidez elevada detectada no sistema de drenagem — verificar imediatamente.,ambiental,alto
+Resíduo sólido em quantidade mínima fora do local correto — verificar imediatamente.,ambiental,baixo
+Emissão de poeira acima do limite legal na área urbana — verificar imediatamente.,ambiental,critico
+ALERTA: Aquecimento moderado no cabo de alimentação,eletrico,medio
+ALERTA: Emissão de gases acima do limite no forno de pelotização,ambiental,alto
+Curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+ALERTA: Arco elétrico detectado no quadro de distribuição,eletrico,critico
+pressão acima do limite na linha de ar comprimido,mecanico,alto
+registro de quase acidente na operação de içamento,seguranca,medio
+Temperatura dentro do limite no quadro elétrico,eletrico,baixo
+Equipamento de combate a incêndio vencido no setor B — verificar imediatamente.,seguranca,medio
+ALERTA: Tensão instável detectada no barramento principal,eletrico,alto
+Desgaste mínimo detectado nos dentes da engrenagem — verificar imediatamente.,mecanico,baixo
+Derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+Variação mínima de frequência detectada — verificar imediatamente.,eletrico,baixo
+Leve variação de vibração no motor auxiliar,mecanico,baixo
+temperatura elevada no mancal da bomba hidráulica,mecanico,alto
+epi inadequado detectado em operador de empilhadeira,seguranca,alto
+Turbidez elevada detectada no sistema de drenagem Acionado em inspeção de rotina.,ambiental,alto
+ALERTA: Falha na proteção de sobrecorrente do painel P07,eletrico,alto
+Desgaste acelerado na correia transportadora 03 — verificar imediatamente.,mecanico,alto
+sinalização temporária ausente em área de manutenção,seguranca,medio
+Desgaste mínimo detectado nos dentes da engrenagem,mecanico,baixo
+falha na proteção de sobrecorrente do painel p07,eletrico,alto
+arco elétrico detectado no quadro de distribuição,eletrico,critico
+Folga detectada no acoplamento do motor elétrico — verificar imediatamente.,mecanico,alto
+Pequena variação no pH do sistema de tratamento — verificar imediatamente.,ambiental,baixo
+desgaste moderado nas sapatas do freio,mecanico,medio
+ALERTA: Vibração fora do padrão no ventilador de exaustão,mecanico,medio
+Efluente fora dos parâmetros de pH no tanque de descarte — verificar imediatamente.,ambiental,alto
+Tensão instável detectada no barramento principal,eletrico,alto
+Arco elétrico detectado no quadro de distribuição Acionado em inspeção de rotina.,eletrico,critico
+Falha crítica no rolamento do motor principal da britagem,mecanico,critico
+variação mínima na turbidez da água de processo,ambiental,baixo
+rompimento de dique de rejeitos detectado na barragem,ambiental,critico
+Variação mínima na turbidez da água de processo,ambiental,baixo
+ALERTA: Sinalização de área de risco danificada na mina,seguranca,alto
+Falha na proteção de sobrecorrente do painel P07,eletrico,alto
+emissão de poeira acima do limite legal na área urbana,ambiental,critico
+desgaste moderado nas sapatas do freio,mecanico,medio
+Sobrecarga crítica no motor de 2000kW da planta,eletrico,critico
+ALERTA: Leve aumento no nível de poeira no pátio de estocagem,ambiental,baixo
+Risco de desabamento identificado na cava norte — verificar imediatamente.,seguranca,critico
+Vazamento de produto químico corrosivo no setor 4 — verificar imediatamente.,seguranca,critico
+falha na proteção de sobrecorrente do painel p07,eletrico,alto
+Temperatura moderada no quadro de comandos elétricos — verificar imediatamente.,eletrico,medio
+leve desvio no procedimento de segurança documentado,seguranca,baixo
+Folga leve detectada no conjunto de rolamentos — verificar imediatamente.,mecanico,medio
+derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+ALERTA: Nível de material particulado acima da média no pátio,ambiental,medio
+emissão de ruído moderada registrada no turno noturno,ambiental,medio
+Registro de comportamento inseguro em observação de campo Acionado em inspeção de rotina.,seguranca,baixo
+temperatura dentro do limite no quadro elétrico,eletrico,baixo
+Temperatura elevada no transformador TR-02 Acionado em inspeção de rotina.,eletrico,alto
+EPI com pequeno dano identificado em inspeção — verificar imediatamente.,seguranca,baixo
+ALERTA: Variação de tensão acima do permitido no setor C,eletrico,medio
+temperatura moderada no quadro de comandos elétricos,eletrico,medio
+EPI inadequado detectado em operador de empilhadeira Acionado em inspeção de rotina.,seguranca,alto
+Colapso estrutural detectado na grelha do britador,mecanico,critico
+Aquecimento moderado no cabo de alimentação,eletrico,medio
+pequena oscilação de corrente no motor secundário,eletrico,baixo
+Procedimento de segurança não seguido no turno noturno Acionado em inspeção de rotina.,seguranca,medio
+temperatura elevada no transformador tr-02,eletrico,alto
+ALERTA: Vibração dentro do limite mas com tendência crescente,mecanico,baixo
+Variação mínima na turbidez da água de processo,ambiental,baixo
+Emissão de gases acima do limite no forno de pelotização Acionado em inspeção de rotina.,ambiental,alto
+Ruído anormal identificado no redutor secundário Acionado em inspeção de rotina.,mecanico,medio
+Vibração excessiva no rolamento do ventilador,mecanico,alto
+ALERTA: Pequena irregularidade em checklist de segurança,seguranca,baixo
+ALERTA: Vazamento de produto químico corrosivo no setor 4,seguranca,critico
+ruído anormal identificado no redutor secundário,mecanico,medio
+acesso não autorizado à área restrita de explosivos,seguranca,alto
+ALERTA: pH do efluente ligeiramente fora do padrão permitido,ambiental,medio
+Registro de comportamento inseguro em observação de campo,seguranca,baixo
+Nível de material particulado acima da média no pátio,ambiental,medio
+temperatura ligeiramente acima do normal no painel,mecanico,baixo
+Variação de tensão acima do permitido no setor C Acionado em inspeção de rotina.,eletrico,medio
+Risco de desabamento identificado na cava norte — verificar imediatamente.,seguranca,critico
+epi com prazo de validade vencido identificado,seguranca,medio
+Ruído levemente acima do padrão interno registrado — verificar imediatamente.,ambiental,baixo
+Folga leve detectada no conjunto de rolamentos — verificar imediatamente.,mecanico,medio
+Vibração fora do padrão no ventilador de exaustão Acionado em inspeção de rotina.,mecanico,medio
+Contaminação do lençol freático confirmada no setor sul — verificar imediatamente.,ambiental,critico
+Turbidez elevada detectada no sistema de drenagem Acionado em inspeção de rotina.,ambiental,alto
+Desgaste mínimo detectado nos dentes da engrenagem Acionado em inspeção de rotina.,mecanico,baixo
+ALERTA: Equipamento de combate a incêndio vencido no setor B,seguranca,medio
+Vibração excessiva no rolamento do ventilador — verificar imediatamente.,mecanico,alto
+Falha no sistema de bloqueio e etiquetagem LOTO — verificar imediatamente.,seguranca,alto
+Resíduo sólido em quantidade mínima fora do local correto,ambiental,baixo
+ALERTA: Falha no sistema de bloqueio e etiquetagem LOTO,seguranca,alto
+Falha intermitente no relé de proteção R-14 Acionado em inspeção de rotina.,eletrico,medio
+Leve variação de tensão no circuito auxiliar — verificar imediatamente.,eletrico,baixo
+Nível de material particulado acima da média no pátio Acionado em inspeção de rotina.,ambiental,medio
+ALERTA: Folga leve detectada no conjunto de rolamentos,mecanico,medio
+Pequena oscilação de corrente no motor secundário — verificar imediatamente.,eletrico,baixo
+folga leve detectada no conjunto de rolamentos,mecanico,medio
+ALERTA: Variação mínima de frequência detectada,eletrico,baixo
+Temperatura elevada no transformador TR-02,eletrico,alto
+Falha intermitente no relé de proteção R-14,eletrico,medio
+ALERTA: Quebra iminente do eixo da correia transportadora,mecanico,critico
+Temperatura ligeiramente acima do normal no painel Acionado em inspeção de rotina.,mecanico,baixo
+nível de poeira acima do permitido na área de britagem,ambiental,alto
+temperatura moderada no quadro de comandos elétricos,eletrico,medio
+Variação mínima de frequência detectada — verificar imediatamente.,eletrico,baixo
+Pequeno acúmulo de resíduos sólidos em área inadequada Acionado em inspeção de rotina.,ambiental,medio
+Quebra iminente do eixo da correia transportadora,mecanico,critico
+Detector de gás tóxico ativado na área de beneficiamento — verificar imediatamente.,seguranca,critico
+Detector de gás tóxico ativado na área de beneficiamento Acionado em inspeção de rotina.,seguranca,critico
+ALERTA: Variação de tensão acima do permitido no setor C,eletrico,medio
+ALERTA: Leve variação de tensão no circuito auxiliar,eletrico,baixo
+ALERTA: Vibração extrema detectada na bomba de polpa,mecanico,critico
+ALERTA: Pequena irregularidade em checklist de segurança,seguranca,baixo
+ALERTA: Pequeno ruído identificado na correia B12,mecanico,baixo
+Temperatura crítica no redutor da escavadeira,mecanico,critico
+Temperatura ligeiramente acima do normal no painel — verificar imediatamente.,mecanico,baixo
+Falha no sistema de aterramento da área de britagem,eletrico,critico
+corrente assimétrica nas fases do motor da bomba,eletrico,alto
+ALERTA: Efluente fora dos parâmetros de pH no tanque de descarte,ambiental,alto
+acidente com vítima na operação de carregamento,seguranca,critico
+Equipamento de combate a incêndio vencido no setor B Acionado em inspeção de rotina.,seguranca,medio
+falha na proteção de sobrecorrente do painel p07,eletrico,alto
+Vazamento crítico de efluente no córrego adjacente Acionado em inspeção de rotina.,ambiental,critico
+ALERTA: Leve variação de vibração no motor auxiliar,mecanico,baixo
+Vibração fora do padrão no ventilador de exaustão — verificar imediatamente.,mecanico,medio
+ALERTA: Trabalhador em área de risco sem equipamento de proteção,seguranca,critico
+sinalização temporária mal posicionada na área c,seguranca,baixo
+ALERTA: Aquecimento moderado no cabo de alimentação,eletrico,medio
+Vazamento de produto químico corrosivo no setor 4 — verificar imediatamente.,seguranca,critico
+Tensão instável detectada no barramento principal,eletrico,alto
+Desgaste moderado nas sapatas do freio,mecanico,medio
+Operador sem habilitação em equipamento pesado Acionado em inspeção de rotina.,seguranca,alto
+ALERTA: Temperatura ligeiramente acima do normal no painel,mecanico,baixo
+ALERTA: Leve variação de tensão no circuito auxiliar,eletrico,baixo
+ALERTA: Falha no sistema de bloqueio e etiquetagem LOTO,seguranca,alto
+vibração excessiva no rolamento do ventilador,mecanico,alto
+Leve desvio no procedimento de segurança documentado Acionado em inspeção de rotina.,seguranca,baixo
+Sobrecarga crítica no motor de 2000kW da planta,eletrico,critico
+Tensão instável detectada no barramento principal,eletrico,alto
+ALERTA: Quebra iminente do eixo da correia transportadora,mecanico,critico
+ALERTA: Vibração fora do padrão no ventilador de exaustão,mecanico,medio
+ALERTA: Falha intermitente no relé de proteção R-14,eletrico,medio
+Sobrecarga no inversor de frequência do motor 04 Acionado em inspeção de rotina.,eletrico,alto
+Registro de quase acidente na operação de içamento Acionado em inspeção de rotina.,seguranca,medio
+Acesso não autorizado à área restrita de explosivos — verificar imediatamente.,seguranca,alto
+ALERTA: Pequena irregularidade em checklist de segurança,seguranca,baixo
+Sinalização de área de risco danificada na mina — verificar imediatamente.,seguranca,alto
+Pequena variação no pH do sistema de tratamento,ambiental,baixo
+vibração dentro do limite mas com tendência crescente,mecanico,baixo
+Desgaste moderado nas sapatas do freio,mecanico,medio
+ALERTA: Sinalização temporária ausente em área de manutenção,seguranca,medio
+Poeira moderadamente elevada detectada no setor leste — verificar imediatamente.,ambiental,medio
+ALERTA: Registro de quase acidente na operação de içamento,seguranca,medio
+Pressão acima do limite na linha de ar comprimido Acionado em inspeção de rotina.,mecanico,alto
+ALERTA: Desgaste mínimo detectado nos dentes da engrenagem,mecanico,baixo
+Variação de tensão acima do permitido no setor C,eletrico,medio
+Vazamento crítico de efluente no córrego adjacente Acionado em inspeção de rotina.,ambiental,critico
+Registro de comportamento inseguro em observação de campo Acionado em inspeção de rotina.,seguranca,baixo
+Pequena irregularidade em checklist de segurança Acionado em inspeção de rotina.,seguranca,baixo
+ALERTA: Nível de material particulado acima da média no pátio,ambiental,medio
+Leve desvio no procedimento de segurança documentado Acionado em inspeção de rotina.,seguranca,baixo
+ALERTA: Poeira moderadamente elevada detectada no setor leste,ambiental,medio
+ALERTA: Equipamento de combate a incêndio vencido no setor B,seguranca,medio
+falha crítica no rolamento do motor principal da britagem,mecanico,critico
+resíduo sólido em quantidade mínima fora do local correto,ambiental,baixo
+ALERTA: Colapso estrutural detectado na grelha do britador,mecanico,critico
+Emissão de ruído moderada registrada no turno noturno Acionado em inspeção de rotina.,ambiental,medio
+Leve variação de vibração no motor auxiliar,mecanico,baixo
+Rompimento de dique de rejeitos detectado na barragem Acionado em inspeção de rotina.,ambiental,critico
+temperatura ligeiramente acima do normal no painel,mecanico,baixo
+ALERTA: Quebra iminente do eixo da correia transportadora,mecanico,critico
+sinalização temporária ausente em área de manutenção,seguranca,medio
+Colapso estrutural detectado na grelha do britador,mecanico,critico
+ruído levemente acima do padrão interno registrado,ambiental,baixo
+ALERTA: Leve aumento no nível de poeira no pátio de estocagem,ambiental,baixo
+falha no sistema de bloqueio e etiquetagem loto,seguranca,alto
+Tensão instável detectada no barramento principal Acionado em inspeção de rotina.,eletrico,alto
+registro de quase acidente na operação de içamento,seguranca,medio
+Sobrecarga crítica no motor de 2000kW da planta Acionado em inspeção de rotina.,eletrico,critico
+Vibração extrema detectada na bomba de polpa — verificar imediatamente.,mecanico,critico
+Contaminação do lençol freático confirmada no setor sul Acionado em inspeção de rotina.,ambiental,critico
+Vazamento de produto químico corrosivo no setor 4 — verificar imediatamente.,seguranca,critico
+Temperatura dentro do limite no quadro elétrico Acionado em inspeção de rotina.,eletrico,baixo
+Sobrecarga crítica no motor de 2000kW da planta,eletrico,critico
+Temperatura crítica no redutor da escavadeira Acionado em inspeção de rotina.,mecanico,critico
+ALERTA: Ruído levemente acima do padrão interno registrado,ambiental,baixo
+Pequena oscilação de corrente no motor secundário Acionado em inspeção de rotina.,eletrico,baixo
+ALERTA: Sinalização de área de risco danificada na mina,seguranca,alto
+Ruído levemente acima do padrão interno registrado,ambiental,baixo
+ALERTA: Ruído acima do permitido pela legislação na área externa,ambiental,alto
+Turbidez elevada detectada no sistema de drenagem,ambiental,alto
+ALERTA: Vibração dentro do limite mas com tendência crescente,mecanico,baixo
+Ruído acima do permitido pela legislação na área externa — verificar imediatamente.,ambiental,alto
+Turbidez elevada detectada no sistema de drenagem Acionado em inspeção de rotina.,ambiental,alto
+ALERTA: EPI com prazo de validade vencido identificado,seguranca,medio
+ruído levemente acima do padrão interno registrado,ambiental,baixo
+Efluente fora dos parâmetros de pH no tanque de descarte,ambiental,alto
+ALERTA: Ruído levemente acima do padrão interno registrado,ambiental,baixo
+Pequeno ruído identificado na correia B12,mecanico,baixo
+leve aumento no nível de poeira no pátio de estocagem,ambiental,baixo
+ALERTA: Leve variação de vibração no motor auxiliar,mecanico,baixo
+ALERTA: Leve desvio no procedimento de segurança documentado,seguranca,baixo
+sinalização temporária mal posicionada na área c,seguranca,baixo
+Emissão de gases acima do limite no forno de pelotização,ambiental,alto
+ALERTA: Desgaste moderado nas sapatas do freio,mecanico,medio
+Sobrecarga crítica no motor de 2000kW da planta Acionado em inspeção de rotina.,eletrico,critico
+Variação mínima na turbidez da água de processo — verificar imediatamente.,ambiental,baixo
+Ruído anormal identificado no redutor secundário — verificar imediatamente.,mecanico,medio
+risco de desabamento identificado na cava norte,seguranca,critico
+Acidente com vítima na operação de carregamento — verificar imediatamente.,seguranca,critico
+ALERTA: Desgaste moderado nas sapatas do freio,mecanico,medio
+ALERTA: Vibração excessiva no rolamento do ventilador,mecanico,alto
+ALERTA: Leve variação de vibração no motor auxiliar,mecanico,baixo
+detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+ALERTA: Leve aumento no nível de poeira no pátio de estocagem,ambiental,baixo
+ALERTA: Curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+emissão de gases acima do limite no forno de pelotização,ambiental,alto
+ALERTA: Vazamento crítico de efluente no córrego adjacente,ambiental,critico
+Falha crítica no rolamento do motor principal da britagem,mecanico,critico
+nível de poeira acima do permitido na área de britagem,ambiental,alto
+Temperatura crítica no redutor da escavadeira,mecanico,critico
+ALERTA: EPI inadequado detectado em operador de empilhadeira,seguranca,alto
+sobrecarga no inversor de frequência do motor 04,eletrico,alto
+Variação de tensão acima do permitido no setor C,eletrico,medio
+Rompimento de dique de rejeitos detectado na barragem,ambiental,critico
+Sinalização temporária mal posicionada na área C — verificar imediatamente.,seguranca,baixo
+ALERTA: Registro de comportamento inseguro em observação de campo,seguranca,baixo
+Temperatura elevada no transformador TR-02 Acionado em inspeção de rotina.,eletrico,alto
+ALERTA: Corrente assimétrica nas fases do motor da bomba,eletrico,alto
+Acidente com vítima na operação de carregamento,seguranca,critico
+leve variação de vibração no motor auxiliar,mecanico,baixo
+Contaminação do lençol freático confirmada no setor sul — verificar imediatamente.,ambiental,critico
+pH do efluente ligeiramente fora do padrão permitido,ambiental,medio
+Leve desvio no procedimento de segurança documentado Acionado em inspeção de rotina.,seguranca,baixo
+Falha no sistema de bloqueio e etiquetagem LOTO — verificar imediatamente.,seguranca,alto
+folga leve detectada no conjunto de rolamentos,mecanico,medio
+ALERTA: Folga leve detectada no conjunto de rolamentos,mecanico,medio
+Registro de comportamento inseguro em observação de campo,seguranca,baixo
+pequeno acúmulo de resíduos sólidos em área inadequada,ambiental,medio
+Rompimento de dique de rejeitos detectado na barragem Acionado em inspeção de rotina.,ambiental,critico
+Aquecimento moderado no cabo de alimentação,eletrico,medio
+Sinalização de área de risco danificada na mina,seguranca,alto
+Falha intermitente no relé de proteção R-14,eletrico,medio
+ALERTA: Desgaste mínimo detectado nos dentes da engrenagem,mecanico,baixo
+ALERTA: Vibração fora do padrão no ventilador de exaustão,mecanico,medio
+Ruído acima do permitido pela legislação na área externa,ambiental,alto
+Folga leve detectada no conjunto de rolamentos,mecanico,medio
+Pequena variação no pH do sistema de tratamento Acionado em inspeção de rotina.,ambiental,baixo
+ALERTA: Vibração dentro do limite mas com tendência crescente,mecanico,baixo
+Falha na proteção de sobrecorrente do painel P07 — verificar imediatamente.,eletrico,alto
+Corrente assimétrica nas fases do motor da bomba,eletrico,alto
+detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+Vibração fora do padrão no ventilador de exaustão Acionado em inspeção de rotina.,mecanico,medio
+Desgaste mínimo detectado nos dentes da engrenagem Acionado em inspeção de rotina.,mecanico,baixo
+curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+vazamento de produto químico corrosivo no setor 4,seguranca,critico
+Falha no sistema de aterramento da área de britagem Acionado em inspeção de rotina.,eletrico,critico
+Acidente com vítima na operação de carregamento Acionado em inspeção de rotina.,seguranca,critico
+ph do efluente ligeiramente fora do padrão permitido,ambiental,medio
+Vibração fora do padrão no ventilador de exaustão,mecanico,medio
+detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+Contaminação do lençol freático confirmada no setor sul — verificar imediatamente.,ambiental,critico
+Emissão de poeira acima do limite legal na área urbana Acionado em inspeção de rotina.,ambiental,critico
+Emissão de ruído moderada registrada no turno noturno — verificar imediatamente.,ambiental,medio
+Falha total no sistema de proteção do transformador Acionado em inspeção de rotina.,eletrico,critico
+Emissão de ruído moderada registrada no turno noturno — verificar imediatamente.,ambiental,medio
+Rompimento de dique de rejeitos detectado na barragem Acionado em inspeção de rotina.,ambiental,critico
+Nível de material particulado acima da média no pátio — verificar imediatamente.,ambiental,medio
+ALERTA: Vazamento crítico de efluente no córrego adjacente,ambiental,critico
+Ruído elétrico identificado no circuito de controle Acionado em inspeção de rotina.,eletrico,baixo
+ruído levemente acima do padrão interno registrado,ambiental,baixo
+epi com prazo de validade vencido identificado,seguranca,medio
+Temperatura elevada no transformador TR-02 — verificar imediatamente.,eletrico,alto
+Resíduo sólido em quantidade mínima fora do local correto — verificar imediatamente.,ambiental,baixo
+Trabalhador em área de risco sem equipamento de proteção,seguranca,critico
+Operador sem habilitação em equipamento pesado Acionado em inspeção de rotina.,seguranca,alto
+Desgaste moderado nas sapatas do freio Acionado em inspeção de rotina.,mecanico,medio
+Arco elétrico detectado no quadro de distribuição — verificar imediatamente.,eletrico,critico
+turbidez elevada detectada no sistema de drenagem,ambiental,alto
+Rompimento de dique de rejeitos detectado na barragem Acionado em inspeção de rotina.,ambiental,critico
+ALERTA: Pequena oscilação de corrente no motor secundário,eletrico,baixo
+Arco elétrico detectado no quadro de distribuição,eletrico,critico
+Contaminação do lençol freático confirmada no setor sul Acionado em inspeção de rotina.,ambiental,critico
+Temperatura moderada no quadro de comandos elétricos Acionado em inspeção de rotina.,eletrico,medio
+Acidente com vítima na operação de carregamento — verificar imediatamente.,seguranca,critico
+ALERTA: pH do efluente ligeiramente fora do padrão permitido,ambiental,medio
+Leve variação de tensão no circuito auxiliar — verificar imediatamente.,eletrico,baixo
+sobrecarga no inversor de frequência do motor 04,eletrico,alto
+Emissão de poeira acima do limite legal na área urbana Acionado em inspeção de rotina.,ambiental,critico
+ALERTA: Tensão instável detectada no barramento principal,eletrico,alto
+Pequena oscilação de corrente no motor secundário,eletrico,baixo
+ALERTA: Ruído elétrico identificado no circuito de controle,eletrico,baixo
+Sobrecarga crítica no motor de 2000kW da planta — verificar imediatamente.,eletrico,critico
+Leve aumento no nível de poeira no pátio de estocagem Acionado em inspeção de rotina.,ambiental,baixo
+nível de poeira acima do permitido na área de britagem,ambiental,alto
+Acesso não autorizado à área restrita de explosivos — verificar imediatamente.,seguranca,alto
+Aquecimento moderado no cabo de alimentação — verificar imediatamente.,eletrico,medio
+EPI com prazo de validade vencido identificado — verificar imediatamente.,seguranca,medio
+Contaminação do lençol freático confirmada no setor sul,ambiental,critico
+Resíduo sólido em quantidade mínima fora do local correto — verificar imediatamente.,ambiental,baixo
+Pequeno acúmulo de resíduos sólidos em área inadequada Acionado em inspeção de rotina.,ambiental,medio
+Emissão de ruído moderada registrada no turno noturno Acionado em inspeção de rotina.,ambiental,medio
+Vazamento crítico de efluente no córrego adjacente,ambiental,critico
+ALERTA: Ruído acima do permitido pela legislação na área externa,ambiental,alto
+Derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+Emissão de gases acima do limite no forno de pelotização,ambiental,alto
+Leve desvio no procedimento de segurança documentado — verificar imediatamente.,seguranca,baixo
+Sinalização temporária mal posicionada na área C Acionado em inspeção de rotina.,seguranca,baixo
+Folga detectada no acoplamento do motor elétrico,mecanico,alto
+Falha no sistema de aterramento da área de britagem — verificar imediatamente.,eletrico,critico
+Leve variação de vibração no motor auxiliar — verificar imediatamente.,mecanico,baixo
+Procedimento de segurança não seguido no turno noturno Acionado em inspeção de rotina.,seguranca,medio
+Temperatura crítica no redutor da escavadeira,mecanico,critico
+Equipamento de combate a incêndio vencido no setor B Acionado em inspeção de rotina.,seguranca,medio
+temperatura ligeiramente acima do normal no painel,mecanico,baixo
+Nível de poeira acima do permitido na área de britagem Acionado em inspeção de rotina.,ambiental,alto
+Ruído acima do permitido pela legislação na área externa — verificar imediatamente.,ambiental,alto
+Emissão de gases acima do limite no forno de pelotização — verificar imediatamente.,ambiental,alto
+Leve aumento no nível de poeira no pátio de estocagem — verificar imediatamente.,ambiental,baixo
+Pressão acima do limite na linha de ar comprimido Acionado em inspeção de rotina.,mecanico,alto
+EPI com pequeno dano identificado em inspeção — verificar imediatamente.,seguranca,baixo
+Falha no sistema de aterramento da área de britagem Acionado em inspeção de rotina.,eletrico,critico
+sinalização temporária mal posicionada na área c,seguranca,baixo
+sinalização de área de risco danificada na mina,seguranca,alto
+Leve desvio no procedimento de segurança documentado Acionado em inspeção de rotina.,seguranca,baixo
+ALERTA: Poeira moderadamente elevada detectada no setor leste,ambiental,medio
+Curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+Variação mínima de frequência detectada — verificar imediatamente.,eletrico,baixo
+ALERTA: Variação mínima de frequência detectada,eletrico,baixo
+ALERTA: Ruído acima do permitido pela legislação na área externa,ambiental,alto
+falha total no sistema de proteção do transformador,eletrico,critico
+falha crítica no rolamento do motor principal da britagem,mecanico,critico
+Derramamento de óleo diesel no rio próximo à mina — verificar imediatamente.,ambiental,critico
+pH do efluente ligeiramente fora do padrão permitido Acionado em inspeção de rotina.,ambiental,medio
+vazamento crítico de efluente no córrego adjacente,ambiental,critico
+ALERTA: Equipamento de combate a incêndio vencido no setor B,seguranca,medio
+Pressão acima do limite na linha de ar comprimido — verificar imediatamente.,mecanico,alto
+Sinalização temporária mal posicionada na área C Acionado em inspeção de rotina.,seguranca,baixo
+detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+EPI com prazo de validade vencido identificado — verificar imediatamente.,seguranca,medio
+Colapso estrutural detectado na grelha do britador Acionado em inspeção de rotina.,mecanico,critico
+temperatura crítica no redutor da escavadeira,mecanico,critico
+Curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+Temperatura moderadamente elevada no compressor — verificar imediatamente.,mecanico,medio
+Vibração extrema detectada na bomba de polpa,mecanico,critico
+Poeira moderadamente elevada detectada no setor leste Acionado em inspeção de rotina.,ambiental,medio
+Arco elétrico detectado no quadro de distribuição,eletrico,critico
+falha no sistema de bloqueio e etiquetagem loto,seguranca,alto
+Pequena oscilação de corrente no motor secundário,eletrico,baixo
+ALERTA: Tensão instável detectada no barramento principal,eletrico,alto
+Acidente com vítima na operação de carregamento Acionado em inspeção de rotina.,seguranca,critico
+emissão de gases acima do limite no forno de pelotização,ambiental,alto
+Variação mínima de frequência detectada,eletrico,baixo
+Pequena irregularidade em checklist de segurança,seguranca,baixo
+ALERTA: Operador sem habilitação em equipamento pesado,seguranca,alto
+Temperatura moderadamente elevada no compressor,mecanico,medio
+Desgaste acelerado na correia transportadora 03 Acionado em inspeção de rotina.,mecanico,alto
+Acesso não autorizado à área restrita de explosivos Acionado em inspeção de rotina.,seguranca,alto
+derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+Vibração fora do padrão no ventilador de exaustão,mecanico,medio
+ALERTA: Ruído levemente acima do padrão interno registrado,ambiental,baixo
+ALERTA: Procedimento de segurança não seguido no turno noturno,seguranca,medio
+Desgaste acelerado na correia transportadora 03 Acionado em inspeção de rotina.,mecanico,alto
+quebra iminente do eixo da correia transportadora,mecanico,critico
+Leve variação de vibração no motor auxiliar Acionado em inspeção de rotina.,mecanico,baixo
+Colapso estrutural detectado na grelha do britador — verificar imediatamente.,mecanico,critico
+ALERTA: Operador sem habilitação em equipamento pesado,seguranca,alto
+pequena oscilação de corrente no motor secundário,eletrico,baixo
+Desgaste mínimo detectado nos dentes da engrenagem Acionado em inspeção de rotina.,mecanico,baixo
+Falha total no sistema de proteção do transformador Acionado em inspeção de rotina.,eletrico,critico
+Vibração excessiva no rolamento do ventilador — verificar imediatamente.,mecanico,alto
+Corrente levemente desbalanceada no motor M-08 Acionado em inspeção de rotina.,eletrico,medio
+Corrente assimétrica nas fases do motor da bomba Acionado em inspeção de rotina.,eletrico,alto
+ALERTA: Poeira moderadamente elevada detectada no setor leste,ambiental,medio
+Sobrecarga no inversor de frequência do motor 04,eletrico,alto
+Sinalização de área de risco danificada na mina — verificar imediatamente.,seguranca,alto
+EPI inadequado detectado em operador de empilhadeira,seguranca,alto
+variação mínima na turbidez da água de processo,ambiental,baixo
+ALERTA: Temperatura elevada no transformador TR-02,eletrico,alto
+Curto-circuito detectado no painel elétrico da subestação,eletrico,critico
+pequeno ruído identificado na correia b12,mecanico,baixo
+leve desvio no procedimento de segurança documentado,seguranca,baixo
+detector de gás tóxico ativado na área de beneficiamento,seguranca,critico
+Poeira moderadamente elevada detectada no setor leste — verificar imediatamente.,ambiental,medio
+acesso não autorizado à área restrita de explosivos,seguranca,alto
+Ruído anormal identificado no redutor secundário Acionado em inspeção de rotina.,mecanico,medio
+EPI com pequeno dano identificado em inspeção — verificar imediatamente.,seguranca,baixo
+Ruído elétrico identificado no circuito de controle — verificar imediatamente.,eletrico,baixo
+Falha crítica no rolamento do motor principal da britagem,mecanico,critico
+pequena variação no ph do sistema de tratamento,ambiental,baixo
+EPI com pequeno dano identificado em inspeção Acionado em inspeção de rotina.,seguranca,baixo
+ALERTA: Folga detectada no acoplamento do motor elétrico,mecanico,alto
+Curto-circuito detectado no painel elétrico da subestação — verificar imediatamente.,eletrico,critico
+Temperatura crítica no redutor da escavadeira — verificar imediatamente.,mecanico,critico
+EPI com prazo de validade vencido identificado — verificar imediatamente.,seguranca,medio
+Risco de desabamento identificado na cava norte — verificar imediatamente.,seguranca,critico
+EPI inadequado detectado em operador de empilhadeira — verificar imediatamente.,seguranca,alto
+Temperatura dentro do limite no quadro elétrico,eletrico,baixo
+ALERTA: Pressão acima do limite na linha de ar comprimido,mecanico,alto
+Corrente levemente desbalanceada no motor M-08 — verificar imediatamente.,eletrico,medio
+epi com pequeno dano identificado em inspeção,seguranca,baixo
+Aquecimento moderado no cabo de alimentação,eletrico,medio
+falha no sistema de aterramento da área de britagem,eletrico,critico
+Quebra iminente do eixo da correia transportadora,mecanico,critico
+temperatura moderada no quadro de comandos elétricos,eletrico,medio
+rompimento de dique de rejeitos detectado na barragem,ambiental,critico
+ruído elétrico identificado no circuito de controle,eletrico,baixo
+Falha na proteção de sobrecorrente do painel P07 — verificar imediatamente.,eletrico,alto
+Pequeno ruído identificado na correia B12,mecanico,baixo
+Variação mínima na turbidez da água de processo,ambiental,baixo
+Derramamento de óleo diesel no rio próximo à mina,ambiental,critico
+Falha no sistema de bloqueio e etiquetagem LOTO Acionado em inspeção de rotina.,seguranca,alto
+Resíduo sólido em quantidade mínima fora do local correto,ambiental,baixo
+ALERTA: EPI com prazo de validade vencido identificado,seguranca,medio
+Falha no sistema de aterramento da área de britagem Acionado em inspeção de rotina.,eletrico,critico
+EPI com pequeno dano identificado em inspeção — verificar imediatamente.,seguranca,baixo
+EPI com pequeno dano identificado em inspeção,seguranca,baixo
+Ruído acima do permitido pela legislação na área externa Acionado em inspeção de rotina.,ambiental,alto
+desgaste mínimo detectado nos dentes da engrenagem,mecanico,baixo
+Turbidez elevada detectada no sistema de drenagem Acionado em inspeção de rotina.,ambiental,alto
+ALERTA: Acesso não autorizado à área restrita de explosivos,seguranca,alto
+Ruído acima do permitido pela legislação na área externa,ambiental,alto
+sinalização temporária ausente em área de manutenção,seguranca,medio
+Vibração excessiva no rolamento do ventilador — verificar imediatamente.,mecanico,alto
+Acesso não autorizado à área restrita de explosivos — verificar imediatamente.,seguranca,alto
+EPI com pequeno dano identificado em inspeção — verificar imediatamente.,seguranca,baixo
+Pequeno acúmulo de resíduos sólidos em área inadequada,ambiental,medio
+Sobrecarga no inversor de frequência do motor 04,eletrico,alto
+ALERTA: Vibração extrema detectada na bomba de polpa,mecanico,critico
+Temperatura moderada no quadro de comandos elétricos — verificar imediatamente.,eletrico,medio
+ALERTA: EPI inadequado detectado em operador de empilhadeira,seguranca,alto
+Pequeno ruído identificado na correia B12 — verificar imediatamente.,mecanico,baixo
+ALERTA: Falha na proteção de sobrecorrente do painel P07,eletrico,alto
+Vibração dentro do limite mas com tendência crescente,mecanico,baixo
+ruído elétrico identificado no circuito de controle,eletrico,baixo
+Acidente com vítima na operação de carregamento Acionado em inspeção de rotina.,seguranca,critico
+ALERTA: Operador sem habilitação em equipamento pesado,seguranca,alto
+ALERTA: Aquecimento moderado no cabo de alimentação,eletrico,medio
+pequena variação no ph do sistema de tratamento,ambiental,baixo
+Variação de tensão acima do permitido no setor C — verificar imediatamente.,eletrico,medio
+efluente fora dos parâmetros de ph no tanque de descarte,ambiental,alto
+ALERTA: Temperatura moderadamente elevada no compressor,mecanico,medio
+ALERTA: Efluente fora dos parâmetros de pH no tanque de descarte,ambiental,alto
+pressão acima do limite na linha de ar comprimido,mecanico,alto
+Pequena oscilação de corrente no motor secundário Acionado em inspeção de rotina.,eletrico,baixo
+Folga detectada no acoplamento do motor elétrico Acionado em inspeção de rotina.,mecanico,alto
+ALERTA: EPI inadequado detectado em operador de empilhadeira,seguranca,alto
+corrente levemente desbalanceada no motor m-08,eletrico,medio
+ALERTA: Falha total no sistema de proteção do transformador,eletrico,critico
+Sinalização de área de risco danificada na mina — verificar imediatamente.,seguranca,alto
+Vibração fora do padrão no ventilador de exaustão Acionado em inspeção de rotina.,mecanico,medio
+ALERTA: Vazamento crítico de efluente no córrego adjacente,ambiental,critico
+vibração extrema detectada na bomba de polpa,mecanico,critico
+poeira moderadamente elevada detectada no setor leste,ambiental,medio
+Temperatura elevada no mancal da bomba hidráulica,mecanico,alto
+ALERTA: Ruído anormal identificado no redutor secundário,mecanico,medio
+Falha na proteção de sobrecorrente do painel P07 Acionado em inspeção de rotina.,eletrico,alto
+Vazamento de produto químico corrosivo no setor 4,seguranca,critico
+ALERTA: Ruído anormal identificado no redutor secundário,mecanico,medio

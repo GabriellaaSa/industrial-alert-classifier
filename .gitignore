@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+outputs/plots/*.png
+outputs/sentence_model.pkl
+outputs/clf_categoria.pkl
+outputs/clf_severidade.pkl
+data/embeddings.npy
+data/X_train.npy
+data/X_all.npy

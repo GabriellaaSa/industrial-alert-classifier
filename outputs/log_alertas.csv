@@ -1,0 +1,18 @@
+timestamp,alerta,categoria,severidade,acao,email_enviado
+2026-05-09 00:27:53,Curto-circuito detectado no painel elétrico da subestação,eletrico,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,False
+2026-05-09 00:28:01,Acidente com vítima na operação de carregamento,seguranca,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,False
+2026-05-09 00:28:08,Falha crítica no rolamento do motor principal da britagem,mecanico,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,False
+2026-05-09 00:28:16,Sobrecarga crítica no motor de 2000kW da planta,eletrico,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,False
+2026-05-09 00:28:23,Emissão de gases acima do limite no forno de pelotização,ambiental,alto,⚠️  AÇÃO URGENTE: Agendar manutenção nas próximas 4 horas,False
+2026-05-09 00:28:28,Ruído anormal identificado no redutor secundário,mecanico,medio,🔔 AÇÃO PROGRAMADA: Incluir na ordem de serviço do próximo turno,False
+2026-05-09 00:28:34,Pequena variação no pH do sistema de tratamento,ambiental,baixo,📋 MONITORAR: Registrar e acompanhar na próxima inspeção,False
+2026-05-09 00:28:40,Acidente com vítima na operação de carregamento,seguranca,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,False
+2026-05-09 00:28:47,Desgaste moderado nas sapatas do freio,mecanico,medio,🔔 AÇÃO PROGRAMADA: Incluir na ordem de serviço do próximo turno,False
+2026-05-09 00:28:53,EPI inadequado detectado em operador de empilhadeira,seguranca,alto,⚠️  AÇÃO URGENTE: Agendar manutenção nas próximas 4 horas,False
+2026-05-09 00:28:58,Vibração excessiva no ventilador de exaustão,mecanico,alto,⚠️  AÇÃO URGENTE: Agendar manutenção nas próximas 4 horas,False
+2026-05-09 00:29:03,Acidente com vítima na operação de carregamento,seguranca,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,False
+2026-05-09 02:12:46,Detector de gás tóxico ativado na área de beneficiamento,seguranca,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,True
+2026-05-09 02:12:58,Desgaste moderado nas sapatas do freio,mecanico,medio,🔔 AÇÃO PROGRAMADA: Incluir na ordem de serviço do próximo turno,False
+2026-05-09 02:13:03,Ruído anormal identificado no redutor secundário,mecanico,medio,🔔 AÇÃO PROGRAMADA: Incluir na ordem de serviço do próximo turno,False
+2026-05-09 02:13:08,Detector de gás tóxico ativado na área de beneficiamento,seguranca,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,True
+2026-05-09 02:13:17,Detector de gás tóxico ativado na área de beneficiamento,seguranca,critico,🚨 AÇÃO IMEDIATA: Parar equipamento e acionar equipe de emergência,True
